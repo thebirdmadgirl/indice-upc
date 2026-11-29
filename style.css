@@ -68,7 +68,7 @@ a{
 }
 
 /*BLEERGH*/
-@media (max-width: 420px) {
+@media (max-width: 440px) {
     main{
         width: auto;
         padding: 30px;
