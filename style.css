@@ -1,0 +1,68 @@
+body{
+    background-image: url(imagenes/trama_xs.png);
+    background-repeat: repeat;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+}
+
+main{
+
+    width: 400px;
+    height: auto;
+    padding: 60px;
+    margin: 80px;
+    background-color: rgb(228, 187, 187);
+    border-radius: 20px;
+    box-shadow: rgba(93, 50, 50, 0.25) 0px 50px 100px -20px, rgba(0, 0, 0, 0.3) 0px 30px 60px -30px, rgba(64, 10, 10, 0.35) 0px -2px 6px 0px inset;
+}
+    
+h1, h4, p{
+    padding: 0;
+    margin: 5px 0 5px 0;
+}
+
+.texto{
+    padding: 0 0 30px 0;
+    text-align: center;
+    font-family: "Space Mono", monospace;
+}
+
+.botones{
+    display: flex;
+    flex-direction: column;
+    row-gap: 15px;
+    margin-bottom: 20px;
+}
+
+.button {
+    padding: 15px;
+    border-radius: 15px;
+    background-color: rgb(214, 7, 7);
+    border: none;
+    transition: all 0.2s ease;
+    text-align: center;
+    font-size: 13px;
+    box-shadow: rgba(0, 0, 0, 0.4) 0px 2px 4px, rgba(0, 0, 0, 0.3) 0px 7px 13px -3px, rgba(0, 0, 0, 0.2) 0px -3px 0px inset;
+}
+.button:hover, .button:active {
+    background-color: #e82020;
+    transform: scale(1.02);
+}
+
+a{
+    font-family: "Space Mono", monospace;
+    color: white;
+    text-decoration: none;
+}
+
+#logo{
+    position: fixed;
+    top: 30px;
+    left: 30px;
+    height: 50px;
+}
